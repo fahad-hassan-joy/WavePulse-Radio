@@ -18,9 +18,11 @@
 * **Responsive Layout:** Sticky vintage radio sidebar on desktop and mobile-friendly bottom player bar
 
 ---
+
 ## 📸 Screenshots
 
 ![WavePulse Radio Screenshot 1](<Screenshot of WavePulse Radio.png>)
+![WavePulse Radio Screenshot 2](<Screenshot of WavePulse Radio (2).png>)
 
 
 ## 🛠️ Tech Stack
